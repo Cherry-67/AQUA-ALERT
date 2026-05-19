@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "AquaAlert",
+    "slug": "aquaalert",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/water_bg.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#d0eaf8"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.aquaalert.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#d0eaf8"
+      },
+      "package": "com.aquaalert.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow AquaAlert to use your location."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow AquaAlert to access your photos.",
+          "cameraPermission": "Allow AquaAlert to use your camera."
+        }
+      ]
+    ]
+  }
+}
